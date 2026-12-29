@@ -1,0 +1,27 @@
+[
+    {
+        "id": "RET001",
+        "question": "What is the return period?",
+        "answer": "Eligible products can be returned within 7 days of delivery."
+    },
+    {
+        "id": "RET002",
+        "question": "Can opened electronics be returned?",
+        "answer": "Opened electronics can only be returned if they are defective."
+    },
+    {
+        "id": "RET003",
+        "question": "How long does a refund take?",
+        "answer": "Refunds are processed within 5 to 7 business days after return approval."
+    },
+    {
+        "id": "RET004",
+        "question": "Can damaged products be returned?",
+        "answer": "Damaged products must be reported within 48 hours of delivery."
+    },
+    {
+        "id": "RET005",
+        "question": "What are the conditions for returning a product?",
+        "answer": "Products must meet the applicable return eligibility conditions and include original packaging and accessories."
+    }
+]

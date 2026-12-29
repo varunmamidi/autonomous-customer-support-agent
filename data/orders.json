@@ -1,0 +1,23 @@
+[
+    {
+        "order_id": "ORD1005",
+        "product": "Wireless Headphones",
+        "status": "Shipped",
+        "expected_delivery": "30-Dec-2026",
+        "carrier": "Sample Logistics"
+    },
+    {
+        "order_id": "ORD1010",
+        "product": "Mechanical Keyboard",
+        "status": "Processing",
+        "expected_delivery": "02-Jan-2027",
+        "carrier": "Not assigned"
+    },
+    {
+        "order_id": "ORD1020",
+        "product": "Bluetooth Speaker",
+        "status": "Delivered",
+        "expected_delivery": "25-Dec-2026",
+        "carrier": "Sample Logistics"
+    }
+]

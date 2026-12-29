@@ -1,0 +1,34 @@
+[
+    {
+        "product_id": "PRD201",
+        "name": "Wireless Headphones",
+        "category": "Audio",
+        "price": 3499,
+        "features": ["Bluetooth", "Black", "Noise Cancellation"],
+        "availability": "In Stock"
+    },
+    {
+        "product_id": "PRD202",
+        "name": "Premium Wireless Headphones",
+        "category": "Audio",
+        "price": 6999,
+        "features": ["Bluetooth", "White"],
+        "availability": "In Stock"
+    },
+    {
+        "product_id": "PRD203",
+        "name": "Mechanical Keyboard",
+        "category": "Accessories",
+        "price": 2499,
+        "features": ["Black", "RGB", "Wired"],
+        "availability": "In Stock"
+    },
+    {
+        "product_id": "PRD204",
+        "name": "Bluetooth Speaker",
+        "category": "Audio",
+        "price": 1999,
+        "features": ["Wireless", "Waterproof"],
+        "availability": "Out of Stock"
+    }
+]

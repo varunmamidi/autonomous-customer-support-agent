@@ -1,0 +1,32 @@
+[
+    {
+        "id": "FAQ001",
+        "question": "How long does standard delivery take?",
+        "answer": "Standard delivery takes 3 to 5 business days."
+    },
+    {
+        "id": "FAQ002",
+        "question": "What payment methods are accepted?",
+        "answer": "We accept UPI, credit cards, debit cards and cash on delivery."
+    },
+    {
+        "id": "FAQ003",
+        "question": "Can I cancel my order?",
+        "answer": "Orders can be cancelled before they are shipped."
+    },
+    {
+        "id": "FAQ004",
+        "question": "Can I change my delivery address?",
+        "answer": "The delivery address can be changed before the order is shipped."
+    },
+    {
+        "id": "FAQ005",
+        "question": "What is the warranty period for electronics?",
+        "answer": "Electronics come with a one-year manufacturer warranty."
+    },
+    {
+        "id": "FAQ006",
+        "question": "How can I reset my password?",
+        "answer": "Use the Forgot Password option on the login page."
+    }
+]
