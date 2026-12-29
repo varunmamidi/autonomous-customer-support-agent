@@ -1,0 +1,8 @@
+.gitattributes export-ignore
+.env export-ignore
+.venv/ export-ignore
+venv/ export-ignore
+chroma_db/ export-ignore
+__pycache__/ export-ignore
+.vscode/ export-ignore
+.idea/ export-ignore
